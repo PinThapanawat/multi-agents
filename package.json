@@ -1,0 +1,28 @@
+{
+  "name": "multi-agent-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI สั่ง AI — orchestrator-worker demo (TypeScript, เรียก Agent CLI จริง)",
+  "scripts": {
+    "web": "tsx src/server.ts",
+    "send": "tsx src/send-to-each.ts",
+    "orchestrate": "tsx src/orchestrate.ts",
+    "web:node": "node src/server.ts",
+    "send:node": "node src/send-to-each.ts",
+    "orchestrate:node": "node src/orchestrate.ts",
+    "web:bun": "bun src/server.ts",
+    "send:bun": "bun src/send-to-each.ts",
+    "orchestrate:bun": "bun src/orchestrate.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "bun": ">=1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
